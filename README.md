@@ -1,2 +1,17 @@
-# Diseno-Web-5MM
-Repositorio académico de Diseño Web de 5.º de Multimedia (5MM) del Centro Educativo en Artes José Cabrera. Incluye clases, apuntes, ejemplos de código, ejercicios, prácticas, proyectos y una bitácora del aprendizaje de HTML y CSS durante el año escolar 2026-2027.
+# Diseño Web | 5.º Multimedia (5MM)
+## Centro Educativo en Artes José Cabrera
+Año escolar 2026-2027 · Docente: Luis Estrella Reynoso · Loma de Cabrera, República Dominicana.
+
+Repositorio académico de teoría, ejemplos, prácticas y bitácora de HTML5 y CSS.
+
+- [Portal académico](index.html)
+- [Bitácora de clases](BITACORA.md)
+- [Unidad I: HTML5](01-HTML/README.md)
+- [Unidad II: CSS](02-CSS/README.md)
+- [Prácticas y evaluación](Practicas/README.md)
+
+## Metodología
+Escribir, interpretar, modificar y explicar el código propio. ChatGPT puede apoyar la consulta y la corrección de errores, pero no sustituye el trabajo del estudiante.
+
+## Privacidad
+No publicar calificaciones ni datos personales de estudiantes. Las fechas no documentadas quedan pendientes de validación.
