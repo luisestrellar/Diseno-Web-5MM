@@ -23,3 +23,6 @@ No publicar calificaciones ni datos personales de estudiantes. Las fechas no doc
 - [Ruta de CSS](02-CSS/README.md)
 
 GitHub Pages: activar rama main y raíz en Settings > Pages. Los resultados de práctica son locales y no oficiales.
+
+## Clases ampliadas
+[15 guías completas de HTML y CSS](clases.html) · [Práctica integradora](Practicas/integracion.html). Los ejemplos originales se conservan en index.html; las versiones ampliadas en ejemplo-mejorado.html.

@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Mi primera página web con CSS interno | 5MM</title><style>*{box-sizing:border-box}body{margin:0;background:#edf2f8;color:#18334f;font:16px/1.65 system-ui,Arial,sans-serif}header{background:#16365c;color:white;padding:28px max(20px,calc((100% - 1080px)/2))}header p{margin:0;color:#d6e7fa}h1{line-height:1.2}main{max-width:1120px;margin:auto;padding:20px}nav{display:flex;flex-wrap:wrap;gap:15px;margin:10px 0}a{color:#175d91}section{background:white;border-radius:12px;padding:clamp(16px,3vw,28px);margin:16px 0}h2{margin-top:0}pre{background:#12283f;color:#e3efff;padding:18px;border-radius:8px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}button,.button{display:inline-block;font:inherit;text-decoration:none;background:#16365c;color:white;border:0;border-radius:6px;padding:10px 14px;cursor:pointer;margin:4px 5px 4px 0}iframe{width:100%;height:440px;background:white;border:1px solid #b6c6d6;border-radius:8px}footer{background:#16365c;color:white;padding:20px;text-align:center}a:focus-visible,button:focus-visible{outline:3px solid #d97706;outline-offset:3px}.note{background:#eaf1fa;padding:12px;border-left:4px solid #2874a6}details{padding:10px 0}summary{cursor:pointer;font-weight:bold}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}li{margin:8px 0}@media print{header,footer,nav,button,iframe{display:none}body{background:white}}</style></head><body><header><p>Centro Educativo en Artes José Cabrera · 5MM</p><h1>Mi primera página web con CSS interno</h1><p>Diseño Web · Año escolar 2026-2027</p></header><main><nav><a href="../../index.html">Portal</a><a href="../../clases.html">Todas las clases</a><a href="../04-external-css/clase.html">Anterior</a><a href="../06-pseudoclases-enlaces/clase.html">Siguiente</a></nav><p class="note">Material basado en las clases y ejemplos preparados hasta el 2 de diciembre de 2026.</p><section><h2>Intención pedagógica</h2><p>Combinar estructura semántica con propiedades básicas.</p><h2>Teoría</h2><p>La práctica original combina body, header, nav, section, h1, h2, p, li, button y footer. color modifica texto; background-color el fondo; font-family la familia; font-size el tamaño; text-align la alineación; text-decoration la decoración; margin el espacio exterior; padding el interior; border el borde; border-radius redondea esquinas; cursor modifica el puntero. nav a selecciona enlaces descendientes de nav. Las propiedades se experimentan ahora y se profundizarán después.</p></section><section><h2>Ejemplo guiado</h2><p>Lee el código, identifica las etiquetas o reglas y predice el resultado antes de abrirlo.</p><pre id="codigo">&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+&lt;meta charset="UTF-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+&lt;title&gt;Mi primera página con CSS&lt;/title&gt;
+&lt;style&gt;
+body { background-color: #edf1f5; font-family: Arial, sans-serif; margin: 0; }
+header { background-color: #16365c; color: white; text-align: center; padding: 30px; }
+h1 { color: white; font-size: 36px; }
+nav { background-color: #2874a6; text-align: center; padding: 15px; }
+nav a { color: white; text-decoration: none; margin: 15px;  display: inline-block;}
+section { background-color: white; margin: 20px; padding: 20px; border-radius: 10px; }
+h2 { color: #16365c; font-size: 26px; }
+p { color: #444444; font-size: 16px; }
+li { color: green; font-size: 18px; }
+button { background-color: #2874a6; color: white; padding: 12px; border: none; border-radius: 5px; cursor: pointer; }
+footer { background-color: #16365c; color: white; text-align: center; padding: 20px; }
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header&gt;
+    &lt;h1&gt;Mi primera página web&lt;/h1&gt;
+    Centro Educativo en Artes José Cabrera
+&lt;/header&gt;
+&lt;nav&gt;
+    &lt;a href="#inicio"&gt;Inicio&lt;/a&gt;
+    &lt;a href="#sobremi"&gt;Sobre mí&lt;/a&gt;
+    &lt;a href="#pasatiempos"&gt;Pasatiempos&lt;/a&gt;
+&lt;/nav&gt;
+&lt;section id="inicio"&gt;
+    &lt;h2&gt;Bienvenidos a mi página&lt;/h2&gt;
+    &lt;p&gt;Esta es mi primera página web utilizando HTML y CSS. Estoy aprendiendo a diseñar y personalizar sitios web.&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="sobremi"&gt;
+    &lt;h2&gt;Sobre mí&lt;/h2&gt;
+    &lt;p&gt;&lt;b&gt;Nombre:&lt;/b&gt; Nombre del estudiante&lt;/p&gt;
+    &lt;p&gt;&lt;b&gt;Grado:&lt;/b&gt; Mi grado y sección&lt;/p&gt;
+    &lt;p&gt;&lt;b&gt;Asignatura:&lt;/b&gt; Diseño Web&lt;/p&gt;
+&lt;/section&gt;
+&lt;section id="pasatiempos"&gt;
+    &lt;h2&gt;Mis pasatiempos&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;Escuchar música&lt;/li&gt;
+        &lt;li&gt;Practicar deportes&lt;/li&gt;
+        &lt;li&gt;Aprender tecnología&lt;/li&gt;
+        &lt;li&gt;Compartir con mis amigos&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;form action="https://www.google.com"&gt;
+        &lt;button type="submit"&gt;Visitar Google&lt;/button&gt;
+    &lt;/form&gt;
+&lt;/section&gt;
+&lt;footer&gt;
+    &amp;copy; 2026 - Mi primera página web
+    &lt;br&gt;&lt;br&gt;
+    Diseño Web - CE en Artes José Cabrera
+&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre><button data-copy="codigo">Copiar HTML</button><a class="button" href="ejemplo-mejorado.html" download>Descargar HTML</a><a class="button" href="index.html">Ejemplo original</a><h3>Resultado en el navegador</h3><iframe title="Resultado del ejemplo" src="ejemplo-mejorado.html" sandbox="allow-forms"></iframe><p><a href="ejemplo-mejorado.html" target="_blank" rel="noopener">Abrir ejemplo en una pestaña</a></p></section><section><h2>Práctica individual</h2><p>Reproduce el código original. Personaliza nombre ficticio, grado, colores, fuentes y tamaños; añade dos pasatiempos y una sección Mis metas. Mantén CSS interno.</p><h3>Errores frecuentes</h3><p>Confundir margin y padding; cambiar HTML cuando se busca modificar apariencia; olvidar el # en un color hexadecimal.</p><h3>Comprobación oral o escrita</h3><ol><li>¿Qué propiedad cambia el fondo?</li><li>¿Qué diferencia existe entre margin y padding?</li><li>¿Qué selecciona nav a?</li></ol><p>Entrega el archivo y demuestra que puedes explicar cada parte sin depender de un código generado por otra persona o por IA.</p></section><script>document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copiado'}catch{alert('Selecciona el código y cópialo manualmente.')}}));</script></main><footer>Material de estudio · Luis Estrella Reynoso</footer></body></html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Introducción, historia y sintaxis de CSS | 5MM</title><style>*{box-sizing:border-box}body{margin:0;background:#edf2f8;color:#18334f;font:16px/1.65 system-ui,Arial,sans-serif}header{background:#16365c;color:white;padding:28px max(20px,calc((100% - 1080px)/2))}header p{margin:0;color:#d6e7fa}h1{line-height:1.2}main{max-width:1120px;margin:auto;padding:20px}nav{display:flex;flex-wrap:wrap;gap:15px;margin:10px 0}a{color:#175d91}section{background:white;border-radius:12px;padding:clamp(16px,3vw,28px);margin:16px 0}h2{margin-top:0}pre{background:#12283f;color:#e3efff;padding:18px;border-radius:8px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}button,.button{display:inline-block;font:inherit;text-decoration:none;background:#16365c;color:white;border:0;border-radius:6px;padding:10px 14px;cursor:pointer;margin:4px 5px 4px 0}iframe{width:100%;height:440px;background:white;border:1px solid #b6c6d6;border-radius:8px}footer{background:#16365c;color:white;padding:20px;text-align:center}a:focus-visible,button:focus-visible{outline:3px solid #d97706;outline-offset:3px}.note{background:#eaf1fa;padding:12px;border-left:4px solid #2874a6}details{padding:10px 0}summary{cursor:pointer;font-weight:bold}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}li{margin:8px 0}@media print{header,footer,nav,button,iframe{display:none}body{background:white}}</style></head><body><header><p>Centro Educativo en Artes José Cabrera · 5MM</p><h1>Introducción, historia y sintaxis de CSS</h1><p>Diseño Web · Año escolar 2026-2027</p></header><main><nav><a href="../../index.html">Portal</a><a href="../../clases.html">Todas las clases</a><a href="../02-inline-css/clase.html">Siguiente</a></nav><p class="note">Material basado en las clases y ejemplos preparados hasta el 2 de diciembre de 2026.</p><section><h2>Intención pedagógica</h2><p>Identificar selector, propiedad, valor y declaración.</p><h2>Teoría</h2><p>HTML surgió con la Web: Tim Berners-Lee describió HTML en 1991. Håkon Wium Lie propuso CSS en 1994 y CSS1 fue recomendación del W3C el 17 de diciembre de 1996. CSS significa Cascading Style Sheets (Hojas de Estilo en Cascada). HTML estructura; CSS presenta; JavaScript añade comportamiento. Una regla tiene selector y bloque de declaraciones; cada declaración contiene propiedad y valor separados por dos puntos. Cuando dos reglas del mismo origen, importancia, capa y especificidad compiten, la posterior prevalece. Hay tres formas principales de incorporar CSS: inline, internal y external.</p></section><section><h2>Ejemplo guiado</h2><p>Lee el código, identifica las etiquetas o reglas y predice el resultado antes de abrirlo.</p><pre id="codigo">&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Introducción, historia y sintaxis de CSS&lt;/title&gt;
+    &lt;style&gt;
+        h1 { color: red; }
+        h2 { color: blue; }
+        h3 { color: green; }
+        h4 { color: orange; }
+        h5 { color: purple; }
+        h6 { color: brown; }
+        p { color: gray; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Encabezado H1&lt;/h1&gt;
+    &lt;h2&gt;Encabezado H2&lt;/h2&gt;
+    &lt;h3&gt;Encabezado H3&lt;/h3&gt;
+    &lt;h4&gt;Encabezado H4&lt;/h4&gt;
+    &lt;h5&gt;Encabezado H5&lt;/h5&gt;
+    &lt;h6&gt;Encabezado H6&lt;/h6&gt;
+    &lt;p&gt;Aprendiendo CSS.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre><button data-copy="codigo">Copiar HTML</button><a class="button" href="ejemplo-mejorado.html" download>Descargar HTML</a><a class="button" href="index.html">Ejemplo original</a><h3>Resultado en el navegador</h3><iframe title="Resultado del ejemplo" src="ejemplo-mejorado.html" sandbox="allow-forms"></iframe><p><a href="ejemplo-mejorado.html" target="_blank" rel="noopener">Abrir ejemplo en una pestaña</a></p></section><section><h2>Práctica individual</h2><p>Escribe las reglas a mano; identifica selector, propiedad y valor; cambia los siete colores. Compara dos reglas h1 de igual prioridad.</p><h3>Errores frecuentes</h3><p>color = red; es incorrecto; los nombres de colores se escriben en inglés y no entre comillas.</p><h3>Comprobación oral o escrita</h3><ol><li>¿Qué significa CSS?</li><li>¿Qué forma una declaración?</li><li>¿Qué sucede con dos reglas equivalentes?</li></ol><p>Entrega el archivo y demuestra que puedes explicar cada parte sin depender de un código generado por otra persona o por IA.</p></section><script>document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copiado'}catch{alert('Selecciona el código y cópialo manualmente.')}}));</script></main><footer>Material de estudio · Luis Estrella Reynoso</footer></body></html>

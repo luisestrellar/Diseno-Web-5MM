@@ -35,3 +35,11 @@ Otros contenidos como Flexbox, Grid y diseño adaptable quedan planificados, no 
 - [Media Queries](29-tema/clase.html)
 - [Responsive Design](30-tema/clase.html)
 - [Proyecto final HTML y CSS](31-tema/clase.html)
+
+## Guías de los contenidos iniciales
+- [Introducción, historia y sintaxis de CSS](01-introduccion-css/clase.html)
+- [Inline CSS — estilos en línea](02-inline-css/clase.html)
+- [Internal CSS — estilos internos](03-internal-css/clase.html)
+- [External CSS — estilos externos](04-external-css/clase.html)
+- [Mi primera página web con CSS interno](05-mi-primera-pagina/clase.html)
+- [Pseudoclases y formato de enlaces](06-pseudoclases-enlaces/clase.html)

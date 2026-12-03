@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+    <h1>Ficha de práctica multimedia</h1>
+    <p>Usa datos ficticios: esta demostración no guarda ni envía información.</p>
+    <form onsubmit="return false">
+        <p><label for="alias">Alias:</label><br><input id="alias" name="alias" required></p>
+        <p><label for="correo">Correo ficticio:</label><br><input type="email" id="correo" name="correo" placeholder="ejemplo@ejemplo.com"></p>
+        <fieldset><legend>Selecciona tu modalidad</legend>
+            <label><input type="radio" name="modalidad" value="academica" required> Académica</label>
+            <label><input type="radio" name="modalidad" value="artes"> Artes</label>
+        </fieldset>
+        <fieldset><legend>Selecciona tus intereses</legend>
+            <label><input type="checkbox" name="interes" value="diseno"> Diseño gráfico</label>
+            <label><input type="checkbox" name="interes" value="web"> Diseño web</label>
+            <label><input type="checkbox" name="interes" value="video"> Video</label>
+        </fieldset>
+        <p><label for="area">Área favorita:</label><select id="area" name="area"><option value="">Seleccionar</option><option>Fotografía</option><option>Animación</option></select></p>
+        <p><label for="comentario">Comentario:</label><br><textarea id="comentario" name="comentario" rows="4" cols="30"></textarea></p>
+        <button type="submit">Comprobar campos</button>
+        <button type="reset">Limpiar</button>
+    </form>
+</body>
+</html>

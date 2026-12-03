@@ -29,3 +29,6 @@ Partir del [ejemplo](../02-CSS/05-mi-primera-pagina/index.html). Personalizar co
 
 ## CSS 03 — Enlaces
 [Actividad de pseudoclases](../02-CSS/06-pseudoclases-enlaces/README.md).
+
+## Práctica integradora
+[Portafolio HTML y CSS](integracion.html), con rúbrica de 100 puntos.
