@@ -15,3 +15,11 @@ Escribir, interpretar, modificar y explicar el código propio. ChatGPT puede apo
 
 ## Privacidad
 No publicar calificaciones ni datos personales de estudiantes. Las fechas no documentadas quedan pendientes de validación.
+
+## Portal ampliado
+- [Laboratorios](Laboratorios/index.html)
+- [Evaluaciones formativas](Evaluaciones/index.html)
+- [Glosario](glosario.html)
+- [Ruta de CSS](02-CSS/README.md)
+
+GitHub Pages: activar rama main y raíz en Settings > Pages. Los resultados de práctica son locales y no oficiales.
